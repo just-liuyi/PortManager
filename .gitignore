@@ -1,25 +1,27 @@
-# Python-generated files
-__pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
-
-# Virtual environments
-.venv
-
-# IDE
-.vscode/
-.idea/
-
-# Logs (written to %LOCALAPPDATA%, but also in-tree during dev)
+# Build artifacts
+/target/
 *.log
 
-# PyInstaller (keep .spec for reproducible builds)
-build/
-dist/
-
-# OS
+# IDE / OS
+.vscode/
+.idea/
 Thumbs.db
 Desktop.ini
+
+# Release packaging
+dist/
+
+# Legacy Python (v0.1.0)
+legacy/python/__pycache__/
+legacy/python/.venv/
+legacy/python/build/
+legacy/python/dist/
+legacy/python/*.egg-info/
+
+# Legacy Tauri (v0.2.0)
+legacy/tauri/node_modules/
+legacy/tauri/dist/
+legacy/tauri/src-tauri/target/
+legacy/tauri/src-tauri/target-new/
+legacy/tauri/src-tauri/gen/
+legacy/tauri/package-lock.json
